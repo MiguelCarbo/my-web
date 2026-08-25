@@ -3,10 +3,272 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mi primera web</title>
+  <meta name="description" content="Página personal de Miguel Carbo, profesional de infraestructura y soluciones Microsoft.">
+  <title>Miguel Carbo | IT Infrastructure</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --text: #172033;
+      --muted: #5d687a;
+      --accent: #1669c9;
+      --accent-dark: #0d4f9e;
+      --line: #dce3ed;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+
+    .container {
+      width: min(960px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    header {
+      background: #102a43;
+      color: #fff;
+      padding: 18px 0;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      color: #fff;
+      font-size: 1.05rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #dbeafe;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover { color: #fff; }
+
+    .hero {
+      padding: 88px 0 76px;
+      background: linear-gradient(135deg, #e8f1fc, #f8fbff);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(2.25rem, 7vw, 4.5rem);
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+    }
+
+    .hero .role {
+      margin: 0;
+      font-size: clamp(1.1rem, 2.2vw, 1.45rem);
+      color: var(--accent-dark);
+      font-weight: 700;
+    }
+
+    .hero .intro {
+      max-width: 720px;
+      margin: 24px 0 0;
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 12px 18px;
+      border-radius: 6px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .button:hover { background: var(--accent-dark); }
+
+    main { padding: 55px 0 70px; }
+
+    section { margin-bottom: 54px; }
+
+    h2 {
+      margin: 0 0 16px;
+      font-size: 1.65rem;
+      letter-spacing: -0.02em;
+    }
+
+    p { margin: 0 0 14px; }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .card {
+      padding: 22px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    .tags li {
+      padding: 7px 11px;
+      background: #e9f2fd;
+      border: 1px solid #cfe0f6;
+      border-radius: 999px;
+      color: #174d88;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .contact {
+      padding: 30px;
+      background: #102a43;
+      border-radius: 10px;
+      color: #fff;
+    }
+
+    .contact h2 { margin-bottom: 8px; }
+    .contact p { color: #dbeafe; }
+    .contact a { color: #fff; font-weight: 700; }
+
+    footer {
+      padding: 26px 0;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 700px) {
+      nav { align-items: flex-start; flex-direction: column; }
+      .hero { padding: 64px 0 55px; }
+      .card-grid { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
 <body>
-  <h1>Hola, mundo</h1>
-  <p>Mi web está publicada con GitHub Pages.</p>
+  <header>
+    <nav class="container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio">Miguel Carbo</a>
+      <ul class="nav-links">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#especialidad">Especialidad</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="container">
+      <p class="role">IT Infrastructure · Microsoft Cloud · Automation</p>
+      <h1>Miguel Carbo</h1>
+      <p class="intro">
+        Profesional de infraestructura IT especializado en entornos Microsoft,
+        gestión de endpoints, identidad, seguridad y soluciones cloud híbridas.
+      </p>
+      <a class="button" href="#contacto">Contactar</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>
+        Trabajo en la administración, despliegue y evolución de servicios tecnológicos
+        empresariales. Me interesa construir soluciones seguras, escalables y fáciles de operar.
+      </p>
+      <p>
+        Esta es una página de prueba publicada con GitHub Pages. El contenido y el diseño se
+        pueden modificar directamente editando el archivo <code>index.html</code>.
+      </p>
+    </section>
+
+    <section id="especialidad">
+      <h2>Áreas de especialidad</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Modern Workplace</h3>
+          <p>Microsoft Intune, Autopilot, Microsoft 365, gestión y protección de dispositivos.</p>
+        </article>
+        <article class="card">
+          <h3>Cloud e identidad</h3>
+          <p>Microsoft Entra ID, Active Directory, Azure y arquitecturas híbridas.</p>
+        </article>
+        <article class="card">
+          <h3>Seguridad y automatización</h3>
+          <p>Microsoft Defender, cumplimiento, PowerShell, APIs y mejora de operaciones.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Tecnologías</h2>
+      <ul class="tags" aria-label="Tecnologías principales">
+        <li>Microsoft Intune</li>
+        <li>Microsoft 365</li>
+        <li>Microsoft Entra ID</li>
+        <li>Azure</li>
+        <li>Windows Server</li>
+        <li>Active Directory</li>
+        <li>PowerShell</li>
+        <li>Microsoft Defender</li>
+        <li>Power Platform</li>
+      </ul>
+    </section>
+
+    <section class="contact" id="contacto">
+      <h2>Contacto</h2>
+      <p>Esta sección es un ejemplo. Sustituye el correo por la dirección que quieras hacer pública.</p>
+      <p><a href="mailto:tu-correo@ejemplo.com">tu-correo@ejemplo.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Miguel Carbo. Página de prueba.</div>
+  </footer>
 </body>
 </html>
